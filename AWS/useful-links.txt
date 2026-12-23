@@ -1,0 +1,9 @@
+YouTube Video for Creating AWS Account: https://youtu.be/AlLafkeq5rg
+
+YouTube Video for Creating IAM user: https://youtu.be/6-32qBJGxzM
+
+YouTube Video for Buying and Configuring Domain name: https://youtu.be/vaI5rSNtBf0
+
+Git repository for this application:  https://github.com/awswithchetan/ecommerce-web-app/blob/main/README.md
+
+Command to clone repository: git clone https://github.com/awswithchetan/ecommerce-web-app.git
